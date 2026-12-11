@@ -1,4 +1,3 @@
-
 resource "github_issue_label" "patch" {
   repository  = var.repository_name
   name        = "semver:patch"
