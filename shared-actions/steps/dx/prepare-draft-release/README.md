@@ -16,6 +16,16 @@ When a pull request is merged, this runs on main branch and analyze labels to pr
 | `workingDirectory` | <p>Reserved for future use; currently unused</p> | `false` | `.` |
 
 
+## Outputs
+
+| name | description |
+| --- | --- |
+| `resolved-version` | <p>Next resolved version (Gitea path only)</p> |
+| `tag-name` | <p>Next release tag (Gitea path only)</p> |
+| `bump` | <p>Resolved semver bump: major/minor/patch (Gitea path only)</p> |
+| `labels` | <p>Comma-separated labels seen on included PRs (Gitea path only)</p> |
+
+
 ## Runs
 
 This action is a `composite` action.
