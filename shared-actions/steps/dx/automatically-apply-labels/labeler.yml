@@ -46,6 +46,7 @@ labels:
     files:
       any:
       - ".github/**"
+      - ".gitea/**"
 
 - label: "docs"
   sync: true
